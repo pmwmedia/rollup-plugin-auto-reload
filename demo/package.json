@@ -8,7 +8,7 @@
   },
   "devDependencies": {
     "eslint": "10.17.0",
-    "globals": "17.15.0",
+    "globals": "17.15.1",
     "rollup": "4.71.1",
     "rollup-plugin-auto-reload": ".."
   }
